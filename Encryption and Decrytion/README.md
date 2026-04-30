@@ -223,15 +223,6 @@ npm start
 
 ---
 
-## 🧠 Key Concepts
-
-- Encryption vs Hashing  
-- Symmetric Encryption  
-- Stream vs Block Cipher  
-- Cybersecurity basics  
-
----
-
 ## 📌 Conclusion
 
 This project helps visualize how secure communication works by demonstrating encryption, transmission, and decryption processes using real-world cryptographic techniques.
